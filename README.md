@@ -116,7 +116,7 @@ Publish the website in the LocalHost.
 
 <div class="header">
     <h2>SLOT TIME TABLE</h2>
-    <p>J Sanjana Singh (26008903)</p>
+    <p>J K Vedhika (26017233)</p>
 </div>
 
 <div class="container">

@@ -116,7 +116,7 @@ Publish the website in the LocalHost.
 
 <div class="header">
     <h2>SLOT TIME TABLE</h2>
-    <p>J K Vedhika (26017233)</p>
+    <p> K Vedhika (26017233)</p>
 </div>
 
 <div class="container">
@@ -146,46 +146,46 @@ Publish the website in the LocalHost.
                  K
             </td>
             <td>FREE SLOT</td>
-            <td>CA</td>
+            <td>EMPD</td>
        </tr>
 
         <tr class="blue">
             <td>TUESDAY</td>
             <td>FWAD</td>
             <td>PYTHON</td>
-            <td>Maths</td>
+            <td>CYBER</td>
             <td>FREE SLOT</td>
         </tr>
 
         <tr class="pink">
            <td>WEDNESDAY</td>
-            <td>DE</td>
+            <td>CYBER</td>
             <td>FREE SLOT</td>
             <td>FREE SLOT</td>
-            <td>CA</td>
+            <td>EDM</td>
         </tr>
 
         <tr class="lightblue">
              <td>THURSDAY</td>
-            <td>FREE SLOT</td>
+            <td>CDS</td>
             <td>PYTHON</td>
-            <td>FREE SLOT</td>
+            <td>EDM</td>
             <td>FREE SLOT</td>
         </tr>
 
         <tr class="cream">
            <td>FRIDAY</td>
-            <td>CDS</td>
+            <td>MATHS</td>
             <td>FREE SLOT</td>
             <td>FREE SLOT</td>
             <td>FREE SLOT</td>
         </tr>
         <tr class="purple">
             <td>SATURDAY</td>
-            <td>CA</td>
+            <td>MATHS</td>
             <td>PYTHON</td>
             <td>FWAD</td>
-            <td>FREE SLOT</td>
+            <td>EMPD</td>
         </tr>
     </table>
 
@@ -206,8 +206,8 @@ Publish the website in the LocalHost.
             </tr>
             <tr>
                 <td>2.</td>
-                <td>19MA201</td>
-                <td>Calculas and Matrix Algebra(MATHS)</td>
+                <td>19MA220</td>
+                <td>Mathematics for Artificial Intelligence(MATHS)</td>
             </tr>
             <tr>
                 <td>3.</td>
@@ -216,8 +216,8 @@ Publish the website in the LocalHost.
             </tr>
             <tr>
                 <td>4.</td>
-                <td>19EY708</td>
-                <td>Career Development Skills (CDS)</td>
+                <td>19AI303</td>
+                <td>Engineering mechanics and product development (EMPD)</td>
             </tr>
             <tr>
                 <td>5.</td>

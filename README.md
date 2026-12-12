@@ -221,13 +221,13 @@ Publish the website in the LocalHost.
             </tr>
             <tr>
                 <td>5.</td>
-                <td>19CS305</td>
-                <td>Computer Architecture (CA)</td>
+                <td>19AI302</td>
+                <td>Engineering design and modelling (EDM)</td>
             </tr>
             <tr>
                 <td>6.</td>
-                <td>19EE404</td>
-                <td>Digital Electronics (DE)</td>
+                <td>19CS418</td>
+                <td>Cyber law and compliance (CYBER)</td>
             </tr>    
     </table>
 
